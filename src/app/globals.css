@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --solar-orange: #F97316;
+    --sky-blue: #0EA5E9;
+    --navy: #0F172A;
+  }
+
+  * {
+    @apply box-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-navy text-white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-navy;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-solar-orange rounded-full;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .btn-primary {
+    @apply bg-solar-orange hover:bg-solar-orange-dark text-white font-semibold
+           px-6 py-3 rounded-xl transition-all duration-300
+           shadow-solar hover:shadow-solar-lg hover:scale-105
+           focus:outline-none focus:ring-2 focus:ring-solar-orange focus:ring-offset-2 focus:ring-offset-navy;
+  }
+
+  .btn-secondary {
+    @apply bg-transparent border-2 border-solar-orange text-solar-orange
+           hover:bg-solar-orange hover:text-white font-semibold
+           px-6 py-3 rounded-xl transition-all duration-300
+           focus:outline-none focus:ring-2 focus:ring-solar-orange focus:ring-offset-2 focus:ring-offset-navy;
+  }
+
+  .btn-blue {
+    @apply bg-sky-blue hover:bg-sky-blue-dark text-white font-semibold
+           px-6 py-3 rounded-xl transition-all duration-300
+           focus:outline-none focus:ring-2 focus:ring-sky-blue focus:ring-offset-2 focus:ring-offset-navy;
+  }
+
+  .section-title {
+    @apply font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white leading-tight;
+  }
+
+  .section-subtitle {
+    @apply text-slate-400 text-lg sm:text-xl max-w-2xl mx-auto leading-relaxed;
+  }
+
+  .card {
+    @apply bg-gradient-to-br from-navy-light to-navy rounded-2xl border border-slate-800
+           shadow-card hover:shadow-card-hover transition-all duration-300;
+  }
+
+  .input-field {
+    @apply w-full bg-navy-light border border-slate-700 rounded-xl px-4 py-3
+           text-white placeholder-slate-500 focus:outline-none focus:ring-2
+           focus:ring-solar-orange focus:border-transparent transition-all duration-200;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-slate-300 mb-1.5;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wide;
+  }
+
+  .badge-orange {
+    @apply badge bg-solar-orange/20 text-solar-orange border border-solar-orange/30;
+  }
+
+  .badge-blue {
+    @apply badge bg-sky-blue/20 text-sky-blue border border-sky-blue/30;
+  }
+
+  .badge-green {
+    @apply badge bg-energy-green/20 text-energy-green border border-energy-green/30;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-solar-orange to-sky-blue bg-clip-text text-transparent;
+  }
+}
+
+/* Cloud animations */
+@keyframes cloudDrift {
+  0% { transform: translateX(-10%); }
+  100% { transform: translateX(110vw); }
+}
+
+.cloud-1 { animation: cloudDrift 60s linear infinite; animation-delay: 0s; }
+.cloud-2 { animation: cloudDrift 80s linear infinite; animation-delay: -25s; }
+.cloud-3 { animation: cloudDrift 50s linear infinite; animation-delay: -10s; }
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Solar panel shimmer */
+.shimmer-panel {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(14, 165, 233, 0.1) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s linear infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}

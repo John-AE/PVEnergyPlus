@@ -1,16 +1,8 @@
 import { NextResponse } from "next/server";
-import { sql } from "@/lib/db";
+import { sql, fetchPackages } from "@/lib/db";
 
 export async function GET() {
-  const rows = await sql(
-    `SELECT p.*, 
-      json_agg(DISTINCT jsonb_build_object('id', pi.id, 'item_name', pi.item_name, 'quantity', pi.quantity, 'sort_order', pi.sort_order) ORDER BY (jsonb_build_object('sort_order', pi.sort_order))) FILTER (WHERE pi.id IS NOT NULL) AS items,
-      json_agg(DISTINCT jsonb_build_object('id', pf.id, 'feature', pf.feature, 'is_included', pf.is_included, 'sort_order', pf.sort_order) ORDER BY (jsonb_build_object('sort_order', pf.sort_order))) FILTER (WHERE pf.id IS NOT NULL) AS features
-     FROM packages p
-     LEFT JOIN package_items pi ON pi.package_id = p.id
-     LEFT JOIN package_features pf ON pf.package_id = p.id
-     GROUP BY p.id ORDER BY p.sort_order ASC`
-  );
+  const rows = await fetchPackages(false);
   return NextResponse.json(rows);
 }
 

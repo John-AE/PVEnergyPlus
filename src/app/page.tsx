@@ -10,32 +10,16 @@ import TestimonialsSection from "@/components/sections/TestimonialsSection";
 import FAQSection from "@/components/sections/FAQSection";
 import BlogPreviewSection from "@/components/sections/BlogPreviewSection";
 import ContactSection from "@/components/sections/ContactSection";
-import { sql } from "@/lib/db";
+import { sql, fetchPackages } from "@/lib/db";
 import type { Package, Testimonial, BlogPost, GalleryItem } from "@/lib/db";
+
+export const dynamic = "force-dynamic";
 
 async function getPackages(): Promise<Package[]> {
   try {
-    const packages = await sql(
-      `SELECT p.*, 
-        json_agg(DISTINCT jsonb_build_object(
-          'id', pi.id, 'item_name', pi.item_name, 
-          'quantity', pi.quantity, 'sort_order', pi.sort_order
-        ) ORDER BY (jsonb_build_object('sort_order', pi.sort_order))) 
-        FILTER (WHERE pi.id IS NOT NULL) AS items,
-        json_agg(DISTINCT jsonb_build_object(
-          'id', pf.id, 'feature', pf.feature, 
-          'is_included', pf.is_included, 'sort_order', pf.sort_order
-        ) ORDER BY (jsonb_build_object('sort_order', pf.sort_order))) 
-        FILTER (WHERE pf.id IS NOT NULL) AS features
-       FROM packages p
-       LEFT JOIN package_items pi ON pi.package_id = p.id
-       LEFT JOIN package_features pf ON pf.package_id = p.id
-       WHERE p.is_active = TRUE
-       GROUP BY p.id
-       ORDER BY p.sort_order ASC`
-    );
-    return packages as Package[];
-  } catch {
+    return await fetchPackages(true);
+  } catch (error) {
+    console.error("Failed to fetch packages:", error);
     return [];
   }
 }

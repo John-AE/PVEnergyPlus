@@ -89,12 +89,12 @@ export default function ContactSection() {
               <h3 className="font-display font-bold text-white text-xl mb-5">Contact Us Directly</h3>
               <div className="space-y-5">
                 <a href="tel:+2348012345678" className="flex items-start gap-3 group">
-                  <div className="w-10 h-10 bg-solar-orange/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <Phone className="w-5 h-5 text-solar-orange" />
+                  <div className="w-10 h-10 bg-zinc-800 border border-zinc-700 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Phone className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <div className="text-slate-400 text-xs mb-0.5">Phone</div>
-                    <div className="text-white group-hover:text-solar-orange transition-colors font-medium">+234 801 234 5678</div>
+                    <div className="text-zinc-400 text-xs mb-0.5">Phone</div>
+                    <div className="text-white group-hover:text-zinc-300 transition-colors font-medium">+234 801 234 5678</div>
                   </div>
                 </a>
                 <a
@@ -103,37 +103,37 @@ export default function ContactSection() {
                   rel="noopener noreferrer"
                   className="flex items-start gap-3 group"
                 >
-                  <div className="w-10 h-10 bg-green-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <MessageCircle className="w-5 h-5 text-green-500" />
+                  <div className="w-10 h-10 bg-zinc-800 border border-zinc-700 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <MessageCircle className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <div className="text-slate-400 text-xs mb-0.5">WhatsApp</div>
-                    <div className="text-white group-hover:text-green-400 transition-colors font-medium">+234 801 234 5678</div>
+                    <div className="text-zinc-400 text-xs mb-0.5">WhatsApp</div>
+                    <div className="text-white group-hover:text-zinc-300 transition-colors font-medium">+234 801 234 5678</div>
                   </div>
                 </a>
                 <a href="mailto:info@pvenergyplus.com" className="flex items-start gap-3 group">
-                  <div className="w-10 h-10 bg-sky-blue/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <Mail className="w-5 h-5 text-sky-blue" />
+                  <div className="w-10 h-10 bg-zinc-800 border border-zinc-700 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Mail className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <div className="text-slate-400 text-xs mb-0.5">Email</div>
-                    <div className="text-white group-hover:text-sky-blue transition-colors font-medium">info@pvenergyplus.com</div>
+                    <div className="text-zinc-400 text-xs mb-0.5">Email</div>
+                    <div className="text-white group-hover:text-zinc-300 transition-colors font-medium">info@pvenergyplus.com</div>
                   </div>
                 </a>
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 bg-energy-green/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <MapPin className="w-5 h-5 text-energy-green" />
+                  <div className="w-10 h-10 bg-zinc-800 border border-zinc-700 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <MapPin className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <div className="text-slate-400 text-xs mb-0.5">Location</div>
+                    <div className="text-zinc-400 text-xs mb-0.5">Location</div>
                     <div className="text-white font-medium">Lagos, Nigeria</div>
-                    <div className="text-slate-400 text-xs">Serving all Lagos areas</div>
+                    <div className="text-zinc-400 text-xs">Serving all Lagos areas</div>
                   </div>
                 </div>
               </div>
             </div>
 
-            <div className="card p-5 bg-gradient-to-br from-solar-orange/10 to-sky-blue/10 border-solar-orange/20">
+            <div className="card p-5 bg-zinc-900 border-zinc-800">
               <div className="text-3xl mb-2">⚡</div>
               <div className="font-semibold text-white mb-1">Quick Response Guaranteed</div>
               <div className="text-slate-400 text-sm">

@@ -111,18 +111,17 @@ export default function WhySolarSection() {
 
         {/* Savings Calculator CTA */}
         <div
-          className={`text-center bg-gradient-to-r from-solar-orange/10 via-sky-blue/10 to-energy-green/10 
-                      border border-solar-orange/20 rounded-3xl p-8 sm:p-12 transition-all duration-700 delay-400
+          className={`text-center bg-zinc-900 border border-zinc-800 rounded-3xl p-8 sm:p-12 transition-all duration-700 delay-400
                       ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
         >
           <div className="text-5xl mb-4">💰</div>
           <h3 className="font-display font-bold text-2xl sm:text-3xl text-white mb-3">
             How Much Could You Save?
           </h3>
-          <p className="text-slate-400 mb-6 max-w-xl mx-auto">
-            If you spend <strong className="text-solar-orange">₦80,000/month</strong> on fuel, 
-            that&apos;s <strong className="text-red-400">₦960,000/year</strong> going up in smoke. 
-            Our Home Comfort solar package at <strong className="text-energy-green">₦1,750,000</strong> pays 
+          <p className="text-zinc-400 mb-6 max-w-xl mx-auto">
+            If you spend <strong className="text-white">₦80,000/month</strong> on fuel, 
+            that&apos;s <strong className="text-zinc-200">₦960,000/year</strong> going up in smoke. 
+            Our Home Comfort solar package at <strong className="text-white">₦1,750,000</strong> pays 
             for itself in under <strong className="text-white">2 years</strong> — then 20+ years of free power!
           </p>
           <a href="#packages" className="btn-primary inline-flex items-center gap-2 text-base px-8 py-4">

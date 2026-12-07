@@ -4,9 +4,9 @@
 
 @layer base {
   :root {
-    --solar-orange: #F97316;
-    --sky-blue: #0EA5E9;
-    --navy: #0F172A;
+    --solar-orange: #3F3F46;
+    --sky-blue: #52525B;
+    --navy: #0A0A0A;
   }
 
   * {
@@ -28,7 +28,7 @@
     @apply bg-navy;
   }
   ::-webkit-scrollbar-thumb {
-    @apply bg-solar-orange rounded-full;
+    @apply bg-zinc-600 rounded-full;
   }
 }
 
@@ -42,23 +42,23 @@
   }
 
   .btn-primary {
-    @apply bg-solar-orange hover:bg-solar-orange-dark text-white font-semibold
+    @apply bg-zinc-800 hover:bg-zinc-700 text-white font-semibold border border-zinc-600
            px-6 py-3 rounded-xl transition-all duration-300
-           shadow-solar hover:shadow-solar-lg hover:scale-105
-           focus:outline-none focus:ring-2 focus:ring-solar-orange focus:ring-offset-2 focus:ring-offset-navy;
+           shadow-solar hover:shadow-solar-lg hover:scale-[1.02]
+           focus:outline-none focus:ring-2 focus:ring-zinc-400 focus:ring-offset-2 focus:ring-offset-navy;
   }
 
   .btn-secondary {
-    @apply bg-transparent border-2 border-solar-orange text-solar-orange
-           hover:bg-solar-orange hover:text-white font-semibold
+    @apply bg-transparent border-2 border-zinc-600 text-white
+           hover:bg-zinc-800 hover:border-zinc-500 font-semibold
            px-6 py-3 rounded-xl transition-all duration-300
-           focus:outline-none focus:ring-2 focus:ring-solar-orange focus:ring-offset-2 focus:ring-offset-navy;
+           focus:outline-none focus:ring-2 focus:ring-zinc-400 focus:ring-offset-2 focus:ring-offset-navy;
   }
 
   .btn-blue {
-    @apply bg-sky-blue hover:bg-sky-blue-dark text-white font-semibold
+    @apply bg-zinc-700 hover:bg-zinc-600 text-white font-semibold border border-zinc-500
            px-6 py-3 rounded-xl transition-all duration-300
-           focus:outline-none focus:ring-2 focus:ring-sky-blue focus:ring-offset-2 focus:ring-offset-navy;
+           focus:outline-none focus:ring-2 focus:ring-zinc-400 focus:ring-offset-2 focus:ring-offset-navy;
   }
 
   .section-title {
@@ -66,22 +66,22 @@
   }
 
   .section-subtitle {
-    @apply text-slate-400 text-lg sm:text-xl max-w-2xl mx-auto leading-relaxed;
+    @apply text-zinc-400 text-lg sm:text-xl max-w-2xl mx-auto leading-relaxed;
   }
 
   .card {
-    @apply bg-gradient-to-br from-navy-light to-navy rounded-2xl border border-slate-800
+    @apply bg-gradient-to-br from-navy-light to-navy rounded-2xl border border-zinc-800
            shadow-card hover:shadow-card-hover transition-all duration-300;
   }
 
   .input-field {
-    @apply w-full bg-navy-light border border-slate-700 rounded-xl px-4 py-3
-           text-white placeholder-slate-500 focus:outline-none focus:ring-2
-           focus:ring-solar-orange focus:border-transparent transition-all duration-200;
+    @apply w-full bg-navy-light border border-zinc-700 rounded-xl px-4 py-3
+           text-white placeholder-zinc-500 focus:outline-none focus:ring-2
+           focus:ring-zinc-400 focus:border-transparent transition-all duration-200;
   }
 
   .label {
-    @apply block text-sm font-medium text-slate-300 mb-1.5;
+    @apply block text-sm font-medium text-zinc-300 mb-1.5;
   }
 
   .badge {
@@ -89,31 +89,21 @@
   }
 
   .badge-orange {
-    @apply badge bg-solar-orange/20 text-solar-orange border border-solar-orange/30;
+    @apply badge bg-zinc-800 text-white border border-zinc-700;
   }
 
   .badge-blue {
-    @apply badge bg-sky-blue/20 text-sky-blue border border-sky-blue/30;
+    @apply badge bg-zinc-800 text-zinc-200 border border-zinc-700;
   }
 
   .badge-green {
-    @apply badge bg-energy-green/20 text-energy-green border border-energy-green/30;
+    @apply badge bg-zinc-800 text-white border border-zinc-700;
   }
 
   .gradient-text {
-    @apply bg-gradient-to-r from-solar-orange to-sky-blue bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-white via-zinc-200 to-zinc-400 bg-clip-text text-transparent;
   }
 }
-
-/* Cloud animations */
-@keyframes cloudDrift {
-  0% { transform: translateX(-10%); }
-  100% { transform: translateX(110vw); }
-}
-
-.cloud-1 { animation: cloudDrift 60s linear infinite; animation-delay: 0s; }
-.cloud-2 { animation: cloudDrift 80s linear infinite; animation-delay: -25s; }
-.cloud-3 { animation: cloudDrift 50s linear infinite; animation-delay: -10s; }
 
 /* Scroll reveal */
 .reveal {
@@ -131,7 +121,7 @@
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(14, 165, 233, 0.1) 50%,
+    rgba(255, 255, 255, 0.06) 50%,
     transparent 100%
   );
   background-size: 200% 100%;

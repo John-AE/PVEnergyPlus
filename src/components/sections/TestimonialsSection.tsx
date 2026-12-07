@@ -51,12 +51,12 @@ export default function TestimonialsSection({ testimonials }: TestimonialsSectio
               style={{ transitionDelay: `${index * 150}ms` }}
             >
               {/* Quote icon */}
-              <Quote className="w-8 h-8 text-solar-orange/30 mb-4" />
+              <Quote className="w-8 h-8 text-zinc-700 mb-4" />
 
               {/* Stars */}
               <div className="flex items-center gap-1 mb-3">
                 {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 text-yellow-400 fill-yellow-400" />
+                  <Star key={i} className="w-4 h-4 text-white fill-white" />
                 ))}
               </div>
 
@@ -67,7 +67,7 @@ export default function TestimonialsSection({ testimonials }: TestimonialsSectio
 
               {/* Customer */}
               <div className="flex items-center gap-3 mt-auto pt-4 border-t border-slate-800">
-                <div className="w-10 h-10 rounded-full bg-solar-gradient flex items-center justify-center font-bold text-white">
+                <div className="w-10 h-10 rounded-full bg-zinc-800 border border-zinc-700 flex items-center justify-center font-bold text-white">
                   {testimonial.customer_name.charAt(0)}
                 </div>
                 <div>

@@ -68,8 +68,8 @@ export default function BlogPreviewSection({ posts }: BlogPreviewSectionProps) {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 ) : (
-                  <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-solar-orange/10 to-sky-blue/10">
-                    <span className="text-4xl">☀️</span>
+                  <div className="w-full h-full flex items-center justify-center bg-zinc-900">
+                    <span className="text-4xl grayscale">☀️</span>
                   </div>
                 )}
               </div>
@@ -81,7 +81,7 @@ export default function BlogPreviewSection({ posts }: BlogPreviewSectionProps) {
                     {formatDate(post.published_at)}
                   </div>
                 )}
-                <h3 className="font-display font-bold text-white text-base mb-2 group-hover:text-solar-orange transition-colors leading-snug">
+                <h3 className="font-display font-bold text-white text-base mb-2 group-hover:text-zinc-300 transition-colors leading-snug">
                   {post.title}
                 </h3>
                 {post.excerpt && (
@@ -89,7 +89,7 @@ export default function BlogPreviewSection({ posts }: BlogPreviewSectionProps) {
                     {post.excerpt}
                   </p>
                 )}
-                <div className="mt-4 text-solar-orange text-sm font-medium flex items-center gap-1">
+                <div className="mt-4 text-white text-sm font-medium flex items-center gap-1">
                   Read more <ArrowRight className="w-3.5 h-3.5" />
                 </div>
               </div>

@@ -56,14 +56,14 @@ export default function Navbar() {
             aria-label="PVEnergyPlus Home"
           >
             <div className="relative">
-              <div className="w-9 h-9 bg-solar-gradient rounded-xl flex items-center justify-center shadow-solar group-hover:shadow-solar-lg transition-all duration-300 group-hover:scale-110">
+              <div className="w-9 h-9 bg-zinc-800 border border-zinc-700 rounded-xl flex items-center justify-center shadow-solar group-hover:bg-zinc-700 transition-all duration-300 group-hover:scale-105">
                 <Sun className="w-5 h-5 text-white" />
               </div>
-              <div className="absolute -top-1 -right-1 w-3 h-3 bg-sky-blue rounded-full border-2 border-navy animate-pulse" />
+              <div className="absolute -top-1 -right-1 w-2.5 h-2.5 bg-white rounded-full border-2 border-navy" />
             </div>
             <div className="flex flex-col leading-none">
               <span className="font-display font-bold text-xl text-white">
-                PV<span className="text-solar-orange">Energy</span>Plus
+                PV<span className="text-zinc-400">Energy</span>Plus
               </span>
               <span className="text-[10px] text-slate-400 font-medium tracking-wider uppercase">
                 Solar Solutions
@@ -77,7 +77,7 @@ export default function Navbar() {
               <a
                 key={link.href}
                 href={link.href}
-                className="px-4 py-2 text-slate-300 hover:text-solar-orange rounded-lg
+                className="px-4 py-2 text-zinc-300 hover:text-white rounded-lg
                            transition-colors duration-200 font-medium text-sm"
               >
                 {link.label}
@@ -116,7 +116,7 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="px-4 py-3 text-slate-300 hover:text-solar-orange hover:bg-navy rounded-xl
+                className="px-4 py-3 text-zinc-300 hover:text-white hover:bg-navy rounded-xl
                            transition-all duration-200 font-medium"
               >
                 {link.label}

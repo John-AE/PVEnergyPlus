@@ -12,10 +12,10 @@ const badgeColors: Record<string, string> = {
 };
 
 const cardAccents: string[] = [
-  "border-slate-700 hover:border-solar-orange/50",
-  "border-solar-orange shadow-solar",
-  "border-sky-blue/50 hover:border-sky-blue",
-  "border-energy-green/50 hover:border-energy-green",
+  "border-zinc-800 hover:border-zinc-600",
+  "border-zinc-500 shadow-card-hover",
+  "border-zinc-700 hover:border-zinc-500",
+  "border-zinc-700 hover:border-zinc-500",
 ];
 
 const defaultPackages = [
@@ -134,7 +134,7 @@ function PackageCard({
     >
       {/* Featured banner */}
       {pkg.is_featured && (
-        <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-solar-gradient px-4 py-1.5 rounded-full text-white text-xs font-bold shadow-solar flex items-center gap-1">
+        <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-zinc-800 border border-zinc-600 px-4 py-1.5 rounded-full text-white text-xs font-bold shadow-solar flex items-center gap-1">
           <Star className="w-3 h-3 fill-white" /> MOST POPULAR
         </div>
       )}
@@ -152,28 +152,28 @@ function PackageCard({
         {/* Price */}
         <div className="mb-6">
           <div className="flex items-baseline gap-1">
-            <span className="font-display font-black text-3xl text-solar-orange">
+            <span className="font-display font-black text-3xl text-white">
               {formatPrice(pkg.price)}
             </span>
           </div>
-          <div className="text-slate-500 text-xs mt-0.5">All-inclusive. Installation included.</div>
+          <div className="text-zinc-500 text-xs mt-0.5">All-inclusive. Installation included.</div>
         </div>
 
         {/* Equipment List */}
         {pkg.items && pkg.items.length > 0 && (
           <div className="mb-5">
-            <div className="text-xs font-semibold text-slate-400 uppercase tracking-wide mb-2">
+            <div className="text-xs font-semibold text-zinc-400 uppercase tracking-wide mb-2">
               Equipment Included:
             </div>
             <ul className="space-y-2">
               {(pkg.items as { id: number; item_name: string; quantity: number }[]).map((item) => (
-                <li key={item.id} className="flex items-start gap-2 text-sm text-slate-300">
-                  <div className="w-4 h-4 bg-solar-orange/20 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <div className="w-1.5 h-1.5 bg-solar-orange rounded-full" />
+                <li key={item.id} className="flex items-start gap-2 text-sm text-zinc-300">
+                  <div className="w-4 h-4 bg-zinc-800 border border-zinc-700 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                    <div className="w-1.5 h-1.5 bg-white rounded-full" />
                   </div>
                   <span>
                     {item.quantity > 1 && (
-                      <span className="text-solar-orange font-medium">{item.quantity}× </span>
+                      <span className="text-white font-semibold">{item.quantity}× </span>
                     )}
                     {item.item_name}
                   </span>
@@ -208,7 +208,7 @@ function PackageCard({
             className={`w-full text-center block py-3 rounded-xl font-semibold text-sm transition-all duration-300 ${
               pkg.is_featured
                 ? "btn-primary"
-                : "bg-navy border-2 border-slate-700 text-slate-200 hover:border-solar-orange hover:text-solar-orange"
+                : "bg-navy border-2 border-zinc-700 text-zinc-200 hover:border-zinc-500 hover:bg-zinc-800 hover:text-white"
             }`}
           >
             Get This Package

@@ -63,8 +63,8 @@ export default function FAQSection() {
               className={cn(
                 "border rounded-2xl overflow-hidden transition-all duration-300",
                 openIndex === index
-                  ? "border-solar-orange/50 bg-solar-orange/5"
-                  : "border-slate-800 bg-navy hover:border-slate-700"
+                  ? "border-zinc-600 bg-zinc-900"
+                  : "border-zinc-800 bg-navy hover:border-zinc-700"
               )}
             >
               <button
@@ -76,7 +76,7 @@ export default function FAQSection() {
                 </span>
                 <ChevronDown
                   className={cn(
-                    "w-5 h-5 text-solar-orange flex-shrink-0 transition-transform duration-300",
+                    "w-5 h-5 text-white flex-shrink-0 transition-transform duration-300",
                     openIndex === index ? "rotate-180" : ""
                   )}
                 />

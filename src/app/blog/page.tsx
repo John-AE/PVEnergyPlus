@@ -34,7 +34,7 @@ export default async function BlogIndexPage() {
 
         {posts.length === 0 ? (
           <div className="text-center py-20">
-            <Sun className="w-12 h-12 text-solar-orange mx-auto mb-4" />
+            <Sun className="w-12 h-12 text-zinc-400 mx-auto mb-4" />
             <div className="text-slate-400">Blog posts coming soon! Check back shortly.</div>
           </div>
         ) : (
@@ -45,8 +45,8 @@ export default async function BlogIndexPage() {
                   {post.cover_image_url ? (
                     <img src={post.cover_image_url} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                   ) : (
-                    <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-solar-orange/10 to-sky-blue/10">
-                      <span className="text-4xl">☀️</span>
+                    <div className="w-full h-full flex items-center justify-center bg-zinc-900">
+                      <span className="text-4xl grayscale">☀️</span>
                     </div>
                   )}
                 </div>
@@ -55,9 +55,9 @@ export default async function BlogIndexPage() {
                     <Calendar className="w-3.5 h-3.5" />
                     {formatDate(post.published_at)}
                   </div>
-                  <h2 className="font-display font-bold text-white mb-2 group-hover:text-solar-orange transition-colors leading-snug">{post.title}</h2>
+                  <h2 className="font-display font-bold text-white mb-2 group-hover:text-zinc-300 transition-colors leading-snug">{post.title}</h2>
                   {post.excerpt && <p className="text-slate-400 text-sm flex-1">{post.excerpt}</p>}
-                  <div className="mt-4 text-solar-orange text-sm font-medium flex items-center gap-1">
+                  <div className="mt-4 text-white text-sm font-medium flex items-center gap-1">
                     Read article <ArrowRight className="w-3.5 h-3.5" />
                   </div>
                 </div>

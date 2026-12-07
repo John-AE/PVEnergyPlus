@@ -30,29 +30,29 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2.5 mb-4">
-              <div className="w-10 h-10 bg-solar-gradient rounded-xl flex items-center justify-center shadow-solar">
+              <div className="w-10 h-10 bg-zinc-800 border border-zinc-700 rounded-xl flex items-center justify-center shadow-solar">
                 <Sun className="w-5 h-5 text-white" />
               </div>
               <div>
                 <div className="font-display font-bold text-xl text-white">
-                  PV<span className="text-solar-orange">Energy</span>Plus
+                  PV<span className="text-zinc-400">Energy</span>Plus
                 </div>
-                <div className="text-[10px] text-slate-400 tracking-wider uppercase">Solar Solutions</div>
+                <div className="text-[10px] text-zinc-400 tracking-wider uppercase">Solar Solutions</div>
               </div>
             </div>
-            <p className="text-slate-400 text-sm leading-relaxed mb-5 max-w-sm">
+            <p className="text-zinc-400 text-sm leading-relaxed mb-5 max-w-sm">
               Making solar available for all Nigerians. Stop spending on fuel — 
               join thousands of Lagos households already enjoying clean, reliable solar power.
             </p>
-            <div className="flex flex-col gap-2.5 text-sm text-slate-400">
-              <a href="tel:+2348012345678" className="flex items-center gap-2 hover:text-solar-orange transition-colors">
-                <Phone className="w-4 h-4 text-solar-orange" /> +234 801 234 5678
+            <div className="flex flex-col gap-2.5 text-sm text-zinc-400">
+              <a href="tel:+2348012345678" className="flex items-center gap-2 hover:text-white transition-colors">
+                <Phone className="w-4 h-4 text-zinc-300" /> +234 801 234 5678
               </a>
-              <a href="mailto:info@pvenergyplus.com" className="flex items-center gap-2 hover:text-solar-orange transition-colors">
-                <Mail className="w-4 h-4 text-solar-orange" /> info@pvenergyplus.com
+              <a href="mailto:info@pvenergyplus.com" className="flex items-center gap-2 hover:text-white transition-colors">
+                <Mail className="w-4 h-4 text-zinc-300" /> info@pvenergyplus.com
               </a>
               <span className="flex items-center gap-2">
-                <MapPin className="w-4 h-4 text-solar-orange" /> Lagos, Nigeria
+                <MapPin className="w-4 h-4 text-zinc-300" /> Lagos, Nigeria
               </span>
             </div>
           </div>
@@ -66,7 +66,7 @@ export default function Footer() {
                   <li key={link.label}>
                     <a
                       href={link.href}
-                      className="text-slate-400 hover:text-solar-orange text-sm transition-colors duration-200"
+                      className="text-zinc-400 hover:text-white text-sm transition-colors duration-200"
                     >
                       {link.label}
                     </a>
@@ -93,7 +93,7 @@ export default function Footer() {
                 key={label}
                 href={href}
                 aria-label={label}
-                className="text-slate-500 hover:text-solar-orange transition-colors duration-200"
+                className="text-zinc-500 hover:text-white transition-colors duration-200"
               >
                 <Icon className="w-5 h-5" />
               </a>

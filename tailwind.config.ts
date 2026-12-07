@@ -10,24 +10,24 @@ const config: Config = {
     extend: {
       colors: {
         solar: {
-          orange: "#F97316",
-          "orange-dark": "#EA580C",
-          "orange-light": "#FED7AA",
+          orange: "#3F3F46",
+          "orange-dark": "#27272A",
+          "orange-light": "#D4D4D8",
         },
         sky: {
-          blue: "#0EA5E9",
-          "blue-dark": "#0284C7",
-          "blue-light": "#BAE6FD",
-          clear: "#7DD3FC",
+          blue: "#52525B",
+          "blue-dark": "#3F3F46",
+          "blue-light": "#E4E4E7",
+          clear: "#A1A1AA",
         },
         energy: {
-          green: "#22C55E",
-          "green-dark": "#16A34A",
+          green: "#D4D4D8",
+          "green-dark": "#A1A1AA",
         },
         navy: {
-          DEFAULT: "#0F172A",
-          light: "#1E293B",
-          mid: "#334155",
+          DEFAULT: "#0A0A0A",
+          light: "#171717",
+          mid: "#27272A",
         },
       },
       fontFamily: {
@@ -35,9 +35,6 @@ const config: Config = {
         display: ["var(--font-outfit)", "system-ui", "sans-serif"],
       },
       animation: {
-        "cloud-drift-slow": "cloudDrift 60s linear infinite",
-        "cloud-drift-medium": "cloudDrift 40s linear infinite",
-        "cloud-drift-fast": "cloudDrift 25s linear infinite",
         "float": "float 6s ease-in-out infinite",
         "pulse-glow": "pulseGlow 2s ease-in-out infinite",
         "scroll-reveal": "scrollReveal 0.8s ease forwards",
@@ -45,17 +42,13 @@ const config: Config = {
         "fadeInUp": "fadeInUp 0.6s ease forwards",
       },
       keyframes: {
-        cloudDrift: {
-          "0%": { transform: "translateX(-10%)" },
-          "100%": { transform: "translateX(110%)" },
-        },
         float: {
           "0%, 100%": { transform: "translateY(0px)" },
           "50%": { transform: "translateY(-12px)" },
         },
         pulseGlow: {
-          "0%, 100%": { boxShadow: "0 0 20px rgba(249,115,22,0.4)" },
-          "50%": { boxShadow: "0 0 40px rgba(249,115,22,0.8)" },
+          "0%, 100%": { boxShadow: "0 0 20px rgba(255,255,255,0.08)" },
+          "50%": { boxShadow: "0 0 36px rgba(255,255,255,0.16)" },
         },
         scrollReveal: {
           "0%": { opacity: "0", transform: "translateY(40px)" },
@@ -71,18 +64,18 @@ const config: Config = {
         },
       },
       backgroundImage: {
-        "sky-gradient": "linear-gradient(180deg, #38BDF8 0%, #7DD3FC 40%, #BAE6FD 70%, #E0F2FE 100%)",
-        "hero-gradient": "linear-gradient(180deg, #0EA5E9 0%, #38BDF8 30%, #7DD3FC 60%, #BAE6FD 100%)",
-        "solar-gradient": "linear-gradient(135deg, #F97316 0%, #EA580C 100%)",
-        "card-gradient": "linear-gradient(145deg, #1E293B 0%, #0F172A 100%)",
-        "shimmer-gradient": "linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.1) 50%, transparent 100%)",
+        "sky-gradient": "linear-gradient(180deg, #18181B 0%, #09090B 100%)",
+        "hero-gradient": "linear-gradient(180deg, #18181B 0%, #0A0A0A 100%)",
+        "solar-gradient": "linear-gradient(135deg, #27272A 0%, #18181B 100%)",
+        "card-gradient": "linear-gradient(145deg, #171717 0%, #0A0A0A 100%)",
+        "shimmer-gradient": "linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.08) 50%, transparent 100%)",
       },
       boxShadow: {
-        "solar": "0 4px 32px rgba(249,115,22,0.3)",
-        "solar-lg": "0 8px 48px rgba(249,115,22,0.4)",
-        "card": "0 4px 24px rgba(0,0,0,0.3)",
-        "card-hover": "0 12px 48px rgba(0,0,0,0.4)",
-        "glow-blue": "0 0 24px rgba(14,165,233,0.4)",
+        "solar": "0 4px 24px rgba(0,0,0,0.45)",
+        "solar-lg": "0 8px 36px rgba(0,0,0,0.6)",
+        "card": "0 4px 24px rgba(0,0,0,0.35)",
+        "card-hover": "0 12px 48px rgba(0,0,0,0.5)",
+        "glow-blue": "0 4px 24px rgba(0,0,0,0.4)",
       },
     },
   },

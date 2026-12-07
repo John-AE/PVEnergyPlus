@@ -37,8 +37,19 @@ export default function HeroSection() {
 
           <h1 className="font-display font-bold text-4xl sm:text-5xl lg:text-7xl text-white leading-[1.08] tracking-tight mb-6">
             Stop Burning{" "}
-            <span className="bg-gradient-to-r from-white via-zinc-200 to-zinc-400 bg-clip-text text-transparent underline decoration-zinc-600 decoration-2 underline-offset-8">
-              Fuel Money
+            <span className="text-[#216869] underline decoration-zinc-600 decoration-2 underline-offset-8">
+              {"Fuel Money".split("").map((char, index) =>
+                char === " " ? (
+                  " "
+                ) : (
+                  <span
+                    key={index}
+                    className="letter-wobble underline decoration-zinc-600 decoration-2 underline-offset-8"
+                  >
+                    {char}
+                  </span>
+                )
+              )}
             </span>
             <br />
             Go Solar Today

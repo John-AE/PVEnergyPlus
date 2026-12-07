@@ -65,7 +65,7 @@ export default function ContactSection() {
     }
   };
 
-  const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2348012345678";
+  const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2347030759456";
 
   return (
     <section id="contact" className="py-20 lg:py-28 bg-navy">

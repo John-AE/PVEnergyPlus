@@ -6,9 +6,12 @@ import type { Package } from "@/lib/db";
 import { formatPrice } from "@/lib/utils";
 
 const badgeColors: Record<string, string> = {
-  orange: "badge-orange",
-  blue: "badge-blue",
-  green: "badge-green",
+  orange: "badge bg-orange-500/20 text-orange-300 border border-orange-500/40",
+  blue: "badge bg-sky-500/20 text-sky-300 border border-sky-500/40",
+  green: "badge bg-emerald-500/20 text-emerald-300 border border-emerald-500/40",
+  purple: "badge bg-purple-500/20 text-purple-300 border border-purple-500/40",
+  red: "badge bg-rose-500/20 text-rose-300 border border-rose-500/40",
+  yellow: "badge bg-amber-500/20 text-amber-300 border border-amber-500/40",
 };
 
 const cardAccents: string[] = [
@@ -98,7 +101,7 @@ export default function PackagesSection({ packages }: PackagesSectionProps) {
               <Zap className="w-4 h-4" /> Get Free Assessment
             </a>
             <a
-              href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2348012345678"}?text=Hello! I need help choosing a solar package.`}
+              href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2347030759456"}?text=Hello! I need help choosing a solar package.`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-secondary inline-flex items-center justify-center gap-2"
@@ -123,7 +126,9 @@ function PackageCard({
   delay: number;
   visible: boolean;
 }) {
-  const badgeClass = pkg.badge_color ? badgeColors[pkg.badge_color] || "badge-orange" : "";
+  const badgeClass = pkg.badge_color
+    ? badgeColors[pkg.badge_color] || "badge bg-zinc-800 text-white border border-zinc-700"
+    : "badge bg-zinc-800 text-white border border-zinc-700";
 
   return (
     <div
@@ -132,8 +137,8 @@ function PackageCard({
                   ${accentClass} ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
       style={{ transitionDelay: `${delay}ms` }}
     >
-      {/* Featured banner */}
-      {pkg.is_featured && (
+      {/* Featured banner (only if package doesn't already have a badge) */}
+      {pkg.is_featured && !pkg.badge && (
         <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-zinc-800 border border-zinc-600 px-4 py-1.5 rounded-full text-white text-xs font-bold shadow-solar flex items-center gap-1">
           <Star className="w-3 h-3 fill-white" /> MOST POPULAR
         </div>

@@ -3,7 +3,7 @@
 import { MessageCircle } from "lucide-react";
 
 export default function WhatsAppButton() {
-  const phone = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2348012345678";
+  const phone = "2347030759456";
   const message = encodeURIComponent(
     "Hello PVEnergyPlus! I'm interested in getting a solar installation. Can you share more details?"
   );
